@@ -1,0 +1,181 @@
+﻿Customer_id,START,STOP,CATEGORY,MILES,Price
+CUST_1001,Mansour,Zayouna,Personal,15.5,11250
+CUST_1002,Hurriya,Washash,Personal,5.3,5000
+CUST_1003,Sadr City,Saydiya,Personal,27.7,19500
+CUST_1004,Jadriya,Karrada,Business,5.9,5250
+CUST_1005,Jadriya,Jihad,Personal,,9250
+CUST_1006,Yarmouk,Dora,Personal,12.0,9250
+CUST_1007,Madain,Zayouna,Business,38.4,
+CUST_1008,Sadr City,Kadhimiya,Business,16.3,13500
+CUST_1009,Sadr City,Karrada,Personal,14.3,10750
+CUST_1010,Karrada,washash,Personal,17.7,13000
+CUST_1011,Zayouna,Ghazaliya,Personal,23.9,17500
+CUST_1012,Sadr City,Shaab,Personal,5.7,5250
+CUST_1013,Zayouna,Karrada,Business,5.7,5250
+CUST_1014,Taji,Sadr City,Personal,34.7,24000
+CUST_1015,Zayouna,Adhamiya,Personal,13.7,10250
+CUST_1016,Amiriya,Saydiya,Personal,12.8,9500
+CUST_1017,Sadr City,Amiriya,Business,27.6,21250
+CUST_1018,Amiriya,Jihad,Business,2.6,3750
+CUST_1019,Kadhimiya,Karrada,Personal,17.6,13000
+CUST_1020,Jihad,Abu Ghraib,Business,15.0,12500
+CUST_1021,Zayouna,Shaab,,10.9,9000
+CUST_1022,Karrada,Kadhimiya,Personal,18.3,13250
+CUST_1023,Amiriya,Jihad,Personal,2.7,3750
+CUST_1024,Adhamiya,Jadriya,Personal,15.6,"11,750 IQD"
+CUST_1025,Kadhimiya,Zayouna,Business,18.5,14750
+CUST_1026,Mansour,Washash,Business,5.3,5250
+CUST_1027,Abu Ghraib,Karrada,Personal,31.4,22000
+CUST_1028,Karrada,Sadr City,Business,15.4,12500
+CUST_1029,Mansour,Dora,Personal,14.2,11250
+CUST_1030,Hurriya,Amiriya,Personal,10.2,8000
+CUST_1031,Bayaa,Taji,Personal,42.0,"IQD 28,500"
+CUST_1032,Jadriya,Mansour,Business,9.3,8250
+CUST_1033,Dora,Yarmouk,Personal,12.4,9250
+CUST_1034,Yarmouk,Taji,Business,31.9,24750
+CUST_1035,Dora,Ghazaliya,Business,22.4,"IQD 17,250"
+CUST_1036,Amiriya,Jadriya,Personal,13.7,10500
+CUST_1037,Sadr City,Jihad,business,26.4,20250
+CUST_1038,Bayaa,Jadriya,Business,8.9,8000
+CUST_1039,Yarmouk,Adhamiya,Personal,9.4,7750
+CUST_1040,Abu Ghraib,Karrada,Personal,33.8,23500
+CUST_1041,Saydiya,Hurriya,Business,17.6,14500
+CUST_1042,Hurriya,Washash,Business,5.6,5250
+CUST_1043,Yarmouk,Jadriya,Business,7.5,6750
+CUST_1044,Adhamiya,Jadriya,Personal,15.3,11250
+CUST_1045,Jadriya,Dora,Personal,4.6,4750
+CUST_1046,Sadr City,Kadhimiya,Business,15.0,11750
+CUST_1047,Taji,,Personal,26.4,19000
+CUST_1048,Shaab,Adhamiya,Business,7.8,7000
+CUST_1049,Sadr City,Mansour,Personal,17.9,13250
+CUST_1050,Saydiya,Sadr City,Personal,27.3,19000
+CUST_1051,Mansour,Kadhimiya,Personal,8.2,7000
+CUST_1052,Karrada,Dora,Personal,9.1,7000
+CUST_1053,Zayouna,Kadhimiya,Personal,17.0,12250
+CUST_1054,,Kadhimiya,Business,9.4,8750
+CUST_1055,Ghazaliya,Jadriya,Business,16.8,13000
+CUST_1056,Dora,Mansour,PERSONAL,14.8,11500
+CUST_1057,Dora,Ghazaliya,Personal,23.0,16500
+CUST_1058,Karrada,Yarmouk,Personal,12.2,9250
+CUST_1059,Mahmudiya,Hurriya,personal,50.9,34750
+CUST_1060,Mahmudiya,Kadhimiya,Business,53.6,39500
+CUST_1061,Saydiya,Jadriya,Business,7.3,6500
+CUST_1062,Saydiya,Ghazaliya,Personal,17.6,12750
+CUST_1063,Dora,Washash,Personal,16.8,12500
+CUST_1064,Karrada,Madain,Business,34.5,25750
+CUST_1065,Mansour,Dora,Personal,13.9,10000
+CUST_1066,Jadriya,Mansour,Business,8.6,8000 IQD
+CUST_1067,Jadriya,Adhamiya,,14.5,12000
+CUST_1068,Saydiya  ,Sadr City,Personal,28.4,20250
+CUST_1069,Mansour,Karrada,Business,11.2,9250
+CUST_1070,Taji,Mansour,Personal,30.4,21000
+CUST_1071,Sadr City,Harthiya,Personal,17.7,12750
+CUST_1072,Dora,Zayouna,Personal,13.6 Km,10750
+CUST_1073,Karrada,Mahmudiya,Personal,42.1,29000
+CUST_1074,Zayouna,Mansour,Personal,15.5,11750
+CUST_1075,MAHMUDIYA,Taji,Business,78.6,57500
+CUST_1076,Hurriya,Yarmouk,Personal,7.9,7000
+CUST_1077,Zayouna,,Personal,20.7,15000
+CUST_1078,Yarmouk,Zayouna,Business,15.7,13250
+CUST_1079,Shaab,Amiriya,Personal,22.3,15500
+CUST_1080,Kadhimiya,Sadr City,Business,16.5,13000
+CUST_1081,Madain,Karrada,Business,39.7,30000
+CUST_1082,Dora,Karrada,Business,8.9,8250
+CUST_1083,Zayouna,Harthiya,Business,13.4,10750
+CUST_1084,Mansour,Yarmouk,Personal,2.6,3500
+CUST_1085,Bayaa,Jihad,Business,5.9,5750
+CUST_1086,Kadhimiya,Mansour,Business,9.6,8500
+CUST_1087,Karrada,Bayaa,Personal,14.4,11250
+CUST_1088,Ghazaliya,Hurriya,Personal,7.1,5750
+CUST_1089,Adhamiya,Sadr City,Busines,13.2,11000
+CUST_1090,Harthiya,Amiriya,Personal,10.0,7500
+CUST_1091,Yarmouk,Adhamiya,Business,10.5,8750
+CUST_1092,Mansour,Dora,Business,14.4,11250
+CUST_1093,Yarmouk,Bayaa,Personal,7.8,7000
+CUST_1094,Zayouna,Sadr City,Business,9.2,8500
+CUST_1095,Jadriya,Bayaa,Business,9.0,7500
+CUST_1096,Jihad,Ghazaliya,Business,10.1,8500
+CUST_1097,Dora,Zayouna,Business,16.0,13250
+CUST_1098,Harthiya,Zayouna,Business,12.6,10500
+CUST_1099,Adhamiya,Amiriya,Business,15.5,12500
+CUST_1100,Shaab,Bayaa,Business,23.4,18250
+CUST_1101,Harthiya,Mansour,Business,2.2 km,3000
+CUST_1102,Kadhimiya,Hurriya,Business,3.4,3750
+CUST_1103,Adhamiya,Mahmudiya,Personal,45.4,30750
+CUST_1104,Sadr City,Harthiya,Business,17.9,14250
+CUST_1105,Amiriya,Dora,Personal,18.3,13750
+CUST_1106,Amiriya,Harthiya,Personal,9.8,8000
+CUST_1107,Adhamiya,Dora,Business,20.9,16750
+CUST_1108,Mansour,Kadhimiya,Personal,8.2,7000
+CUST_1109,Harthiya,Jadriya,Personal,6.8,6250
+CUST_1110,Zayouna,Karrada,Personal,6.3,5750
+CUST_1111,Shaab,Kadhimiya,Business,10.1,8750
+CUST_1112,Zayouna,Bayaa,Business,20.6,16000
+CUST_1113,Sadr City,Karrada,Business,14.2,
+CUST_1114,Abu Ghraib,Adhamiya,Personal ,28.4,19500
+CUST_1115,Sadr City,Saydiya,Personal,26.7,18500
+CUST_1116,Karrada,Abu Ghraib,Business,33.2,"IQD 25,250"
+CUST_1117,Madain,Washash,Personal,49.3,33500
+CUST_1118,Dora,Zayouna,Personal,14.4,10500
+CUST_1119,Karrada,Zayouna,Business,6.5,6000
+CUST_1120,Shaab,Jadriya,Business,17.8,14500
+CUST_1121,Yarmouk,Adhamiya,Business,10.1,8250
+CUST_1122,Saydiya,Harthiya,Personal,10.4,8750
+CUST_1123,Kadhimiya,Zayouna,Business,17.7,14250
+CUST_1124,Bayaa,Zayouna,Personal,19.8,14000
+CUST_1125,Madain,Hurriya,Business,50.2,37750
+CUST_1126,Taji,Sadr City,Personal,34.2,24250
+CUST_1127,Bayaa,Adhamiya,Personal,17.1,12750
+CUST_1128,Hurriya,Mansour,Business,6.5,6500
+CUST_1129,Hurriya,Zayouna,Personal,18.9,13500
+CUST_1130,,Harthiya,Personal,2.9,3000
+CUST_1131,Mansour,Sadr City,Personal,18.5,13250
+CUST_1132,Jihad,Sadr City,Personal,28.1,19500
+CUST_1133,Jihad,Abu Ghraib,Business,15.2,12500
+CUST_1134,Amiriya,Mansour,Business,8.8,8000
+CUST_1135,Adhamiya,Mansour,Personal,7.6,6500
+CUST_1136,Taji,Kadhimiya,Personal,26.3,18250
+CUST_1137,Jadriya,Ghazaliya,Business,17.6,14250
+CUST_1138,Zayouna,Karrada,Business,6.6KM,6500
+CUST_1139,Jihad,Kadhimiya,Personal,14.2,10500
+CUST_1140,Hurriya,Karrada,Personal,15.3,11750
+CUST_1141,Mansour,Adhamiya,Personal,7.2,5750
+CUST_1142,Sadr City,Hurriya,Personal,17.6,12750
+CUST_1143,Amiriya,Mahmudiya,Personal,39.6 Km,27750
+CUST_1144,Sadr City,Zayouna,Personal,8.9,7000
+CUST_1145,Mansour,Karrada,Personal,11.5,8750
+CUST_1146,Mansour,Adhamiya,Business,8.1,7750
+CUST_1147,Madain,Karrada,Personal,38.3KM,26750
+CUST_1148,Harthiya,Kadhimiya,Personal,10.4,8250
+CUST_1149,Zayouna,Hurriya,Personal,17.7,12750
+CUST_1150,Mansour,Adhamiya,Business,7.4,7000
+CUST_1151,Bayaa,Abu Ghraib,Personal,20.1,14250
+CUST_1152,Mahmudiya,Karrada,Personal,39.0,27250
+CUST_1153,Sadr City,Mansour,Business,16.2,13250
+CUST_1154,Karrada,Sadr City,Personal,13.6,10750
+CUST_1155,Harthiya,Sadr City,Personal,17.6,12500
+CUST_1156,Mansour,Dora,Business,,10750
+CUST_1157,Sadr City,Kadhimiya,Personal,16.6,11750
+CUST_1158,Ghazaliya,Zayouna,Personal,25.5,18000
+CUST_1159,Saydiya,Dora,Personal,6.4,6000
+CUST_1160,ZAYOUNA,Kadhimiya,Business,18.9,14750
+CUST_1161,Jadriya,Zayouna,Personal,12.0,9500
+CUST_1162,Mansour,Zayouna,Business,14.6,12000
+CUST_1163,Taji,Yarmouk,Business,34.5,25750
+CUST_1164,Kadhimiya,Hurriya,Business,3.6,4500
+CUST_1165,Saydiya,Karrada,Personal,13.2,10500
+CUST_1166,Sadr City,JIHAD,Personal,26.6,18750
+CUST_1167,Yarmouk,Mansour,Business,3.0,3500
+CUST_1168,Mahmudiya,Kadhimiya,Business,53.0,39000
+CUST_1169,Sadr City,Washash,Business,20.5,16500
+CUST_1170,Karrada,Saydiya,Personal,13.7,10000
+CUST_1171,Washash,Sadr City,Business,23.8,19000
+CUST_1172,Amiriya,Shaab,Personal,23.5,17250
+CUST_1173,Abu Ghraib,Hurriya,Business,22.5,17500
+CUST_1174,Karrada,Harthiya,Business,8.6,7750
+CUST_1175,Harthiya,Zayouna,Business,14.4,12000
+CUST_1176,Sadr City,Zayouna,Personal,9.4,7250
+CUST_1177,Sadr City,Adhamiya,Business,11.3,9000
+CUST_1178,Karrada,Yarmouk,Business,12.4,10000
+CUST_1179,Mansour,Adhamiya,Personal,7.4,6500
+CUST_1180,Harthiya,Zayouna,Business,12.3,10500
